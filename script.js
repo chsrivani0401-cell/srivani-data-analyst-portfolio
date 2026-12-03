@@ -1,9 +1,8 @@
-
 (function () {
   'use strict';
   var root = document.documentElement;
   var osReduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (osReduce) root.classList.add('no-motion');
+  /* motion always starts ON; visitors can pause it with the Motion button */
   function reduce() { return root.classList.contains('no-motion'); }
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
@@ -127,12 +126,19 @@
     });
   }
 
-  /* animated background: waves + data network (text removed) */
+  /* animated background: waves + data streams + data network */
   var cv = $('#bg');
   if (cv && cv.getContext) {
     var ctx = cv.getContext('2d'), W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
-    var pts = [], mouse = { x: -999, y: -999 }, t = 0, last = 0;
-
+    var pts = [], tokens = [], mouse = { x: -999, y: -999 }, t = 0, last = 0;
+    var tokenWords = ['SELECT', 'JOIN', 'GROUP BY', 'SUM()', 'AVG()', 'COUNT()', 'PIVOT', 'DAX', 'KPI', 'ETL', '+12.4%', '36.14K', '292', 'WHERE', 'VLOOKUP', 'CAGR', '▲ 8.2%', 'Q3'];
+    var streams = [
+      { y: 0.10, sp: 34,  txt: '  12.4%    36.14K    292    +8.2%    SELECT    SUM(sales)    GROUP BY    ▲ Q3    KPI    JOIN    AVG()    ORDERS 100    ' },
+      { y: 0.31, sp: -26, txt: '  PIVOT    DAX    COUNT(*)    North ▲    April ▲    Laptop    ETL    WHERE    CAGR    YoY +14%    VLOOKUP    ' },
+      { y: 0.52, sp: 40,  txt: '  1010    0110    36.14K    0.82    1.47    ▲ 22%    ▼ 3%    mean    median    σ    Σ    r = 0.91    p < 0.05    ' },
+      { y: 0.72, sp: -32, txt: '  Electronics    Furniture    Accessories    Laptop    North    South    East    West    Total Sales    Units    ' },
+      { y: 0.91, sp: 28,  txt: '  CREATE VIEW    ORDER BY    LEFT JOIN    HAVING    CASE WHEN    DATEPART    RANK()    OVER()    ' }
+    ];
     var waves = [
       { base: 0.22, amp: 26, f: 0.0042, s: 0.55, a: 0.20 },
       { base: 0.46, amp: 34, f: 0.0031, s: -0.42, a: 0.22 },
@@ -146,6 +152,7 @@
       cv.style.width = window.innerWidth + 'px'; cv.style.height = window.innerHeight + 'px';
       var n = Math.min(80, Math.floor((window.innerWidth * window.innerHeight) / 18000));
       pts = []; for (var i = 0; i < n; i++) pts.push({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .5 * dpr, vy: (Math.random() - .5) * .5 * dpr, ph: Math.random() * 6.28 });
+      tokens = []; for (var j = 0; j < 18; j++) tokens.push({ t: tokenWords[j % tokenWords.length], x: Math.random() * W, y: Math.random() * H, v: (.25 + Math.random() * .45) * dpr, a: .16 + Math.random() * .2, s: 11 + Math.random() * 6 });
     }
 
     function drawWaves() {
@@ -164,6 +171,15 @@
         ctx.globalAlpha = w.a * 0.14; ctx.fillStyle = grad; ctx.fill();
       }
       ctx.globalAlpha = 1;
+    }
+
+    function drawStreams() {
+      ctx.font = (13 * dpr) + 'px "JetBrains Mono", monospace';
+      ctx.fillStyle = 'rgba(165,190,255,0.20)';
+      for (var i = 0; i < streams.length; i++) {
+        var s = streams[i], w = ctx.measureText(s.txt).width, off = (((t * s.sp * dpr) % w) + w) % w;
+        for (var x = -off; x < W; x += w) ctx.fillText(s.txt, x, H * s.y);
+      }
     }
 
     function drawNetwork(dt) {
@@ -194,6 +210,15 @@
       ctx.shadowColor = 'rgba(34,211,238,.9)'; ctx.shadowBlur = 10 * dpr; ctx.fillStyle = 'rgba(34,211,238,.95)';
       for (i = 0; i < pts.length; i++) { ctx.beginPath(); ctx.arc(pts[i].x, pts[i].y, 2.4 * dpr, 0, 6.283); ctx.fill(); }
       ctx.shadowBlur = 0;
+    }
+
+    function drawTokens(dt) {
+      for (var i = 0; i < tokens.length; i++) {
+        var k = tokens[i];
+        if (dt) { k.y -= k.v * dt * 60; if (k.y < -20) { k.y = H + 20; k.x = Math.random() * W; } }
+        ctx.font = (k.s * dpr) + 'px "JetBrains Mono", monospace';
+        ctx.fillStyle = 'rgba(190,210,255,' + k.a + ')'; ctx.fillText(k.t, k.x, k.y);
+      }
     }
 
     function frame(now) {
