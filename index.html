@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -13,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=3">
 </head>
 <body>
   <canvas id="bg" aria-hidden="true"></canvas>
@@ -45,7 +44,7 @@
           <span class="ring ring-one" aria-hidden="true"></span>
           <span class="ring ring-two" aria-hidden="true"></span>
           <div class="photo-wrap">
-            <img class="profile-photo" src="chatla_srivani_github_profile.jpg" alt="Srivani Chatla, Data Analyst" onerror="this.style.display='none';this.parentNode.classList.add('no-photo')">
+            <img class="profile-photo" src="srivani-profile.jpg" alt="Srivani Chatla, Data Analyst" onerror="this.style.display='none';this.parentNode.classList.add('no-photo')">
             <span class="photo-fallback" aria-hidden="true">SC</span>
           </div>
 
@@ -116,14 +115,14 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
+    <!-- PROJECT -->
     <section class="section projects-section" id="projects">
       <div class="container">
         <div class="section-heading"><div class="reveal"><p class="eyebrow">03 / PROJECTS</p><h2>Data in <span class="grad-text">action.</span></h2></div><p class="section-intro reveal">Two projects, from sales performance to customer retention, turning raw data into clear insights.</p></div>
 
         <article class="project-card reveal">
           <div class="project-art tilt">
-            <img class="project-screenshot" src="Screenshot%202026-10-10%20192058.png" loading="lazy" alt="Retail Sales Analysis dashboard showing total sales of 36.14K, 100 orders, 292 units sold, category and regional sales, product sales, and monthly sales trend">
+            <img class="project-screenshot" src="retail-sales-dashboard.png" loading="lazy" alt="Retail Sales Analysis dashboard showing total sales of 36.14K, 100 orders, 292 units sold, category and regional sales, product sales, and monthly sales trend">
             <span class="art-caption">ACTUAL PROJECT / POWER BI DASHBOARD</span>
           </div>
           <div class="project-info">
@@ -146,7 +145,7 @@
 
         <article class="project-card reveal" style="margin-top:28px">
           <div class="project-art tilt">
-            <img class="project-screenshot" src="Screenshot%202026-12-03%20140002.png" loading="lazy" alt="Customer Churn and Retention Analysis Excel dashboard built on the IBM Telco Customer Churn dataset" onerror="this.style.display='none';this.parentNode.classList.add('no-img')">
+            <img class="project-screenshot" src="churn-dashboard.png" loading="lazy" alt="Customer Churn and Retention Analysis Excel dashboard built on the IBM Telco Customer Churn dataset" onerror="this.style.display='none';this.parentNode.classList.add('no-img')">
             <div class="art-fallback" aria-hidden="true">
               <div class="mini-bars big"><i style="--d:0s"></i><i style="--d:.15s"></i><i style="--d:.3s"></i><i style="--d:.45s"></i><i style="--d:.6s"></i><i style="--d:.75s"></i><i style="--d:.9s"></i><i style="--d:1.05s"></i></div>
               <span class="fc-label">EXCEL DASHBOARD</span>
@@ -156,7 +155,7 @@
           <div class="project-info">
             <div class="project-status"><span class="status-dot"></span> PROJECT 02 · COMPLETED</div>
             <h3>Customer Churn &amp; Retention Analysis</h3>
-            <p>I analysed the IBM Telco Customer Churn dataset to find which customer segments are more likely to leave. Using Excel, PivotTables and formulas, I explored how contract type, tenure, payment method and services relate to churn, and presented the results in an interactive Excel dashboard.</p>
+            <p>I analysed the IBM Telco Customer Churn dataset to find which customer segments are more likely to leave. Using Power Query, PivotTables and formulas, I explored how contract type, tenure, payment method and services relate to churn, and presented the results in an interactive Excel dashboard.</p>
 
             <div class="kpis">
               <div class="kpi"><b><span data-count="7.04" data-decimals="2">0</span>K</b><span>Customers</span></div>
@@ -215,6 +214,6 @@
 
   <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span>Srivani Chatla<span class="brand-dot">.</span></span></a><a href="#home" class="back-top">Back to top ↑</a><small>© <span id="year"></span> Srivani Chatla</small></div></footer>
   <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="true">⏸ Motion: on</button>
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
