@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Srivani Chatla, Data Analyst skilled in SQL, Excel, Power BI and Python, turning data into clear business insights.">
+  <meta property="og:title" content="Srivani Chatla | Data Analyst Portfolio">
+  <meta property="og:description" content="SQL, Excel, Power BI and Python. Turning data into clearer decisions.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#070b14">
+  <title>Srivani Chatla | Data Analyst Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Srivani Chatla home"><span class="brand-mark">S</span><span>Srivani Chatla<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-cta">Let's connect <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal"><span class="status-dot"></span> OPEN TO DATA ANALYST ROLES &amp; INTERNSHIPS</p>
+          <h1 class="reveal">Turning data into <span class="grad-text">clearer decisions.</span></h1>
+          <p class="typed-line reveal"><span class="prompt">&gt;</span> I work with <span id="typed" class="typed"></span><span class="caret"></span></p>
+          <p class="hero-text reveal">Hi, I'm <strong>Srivani Chatla</strong>, a Computer Science graduate who enjoys exploring data, finding patterns, and presenting insights in a simple, useful way.</p>
+          <div class="hero-actions reveal"><a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="button button-secondary" href="https://www.linkedin.com/in/srivanichatla" target="_blank" rel="noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a></div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portrait of Srivani Chatla surrounded by animated sample charts">
+          <span class="ring ring-one" aria-hidden="true"></span>
+          <span class="ring ring-two" aria-hidden="true"></span>
+          <div class="photo-wrap">
+            <img class="profile-photo" src="srivani-profile.jpg" alt="Srivani Chatla, Data Analyst" onerror="this.style.display='none';this.parentNode.classList.add('no-photo')">
+            <span class="photo-fallback" aria-hidden="true">SC</span>
+          </div>
+
+          <div class="float-card fc-bars" aria-hidden="true">
+            <span class="fc-label">SALES / MONTH</span>
+            <div class="mini-bars"><i style="--d:0s"></i><i style="--d:.2s"></i><i style="--d:.4s"></i><i style="--d:.6s"></i><i style="--d:.8s"></i><i style="--d:1s"></i><i style="--d:1.2s"></i></div>
+          </div>
+          <div class="float-card fc-line" aria-hidden="true">
+            <span class="fc-label">TREND</span>
+            <svg viewBox="0 0 120 50" class="mini-line"><defs><linearGradient id="lg" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a78bfa"/></linearGradient></defs><path d="M2 40 L20 32 L38 36 L56 20 L74 26 L92 10 L118 14" /><circle cx="118" cy="14" r="3"/></svg>
+          </div>
+          <div class="float-card fc-donut" aria-hidden="true">
+            <svg viewBox="0 0 42 42" class="mini-donut"><circle class="d-bg" cx="21" cy="21" r="15.9"/><circle class="d-a" cx="21" cy="21" r="15.9"/><circle class="d-b" cx="21" cy="21" r="15.9"/></svg>
+            <span class="fc-label">SHARE</span>
+          </div>
+          <span class="chip chip-1" aria-hidden="true">SELECT *</span>
+          <span class="chip chip-2" aria-hidden="true">SUM()</span>
+          <span class="chip chip-3" aria-hidden="true">PIVOT</span>
+          <span class="chip chip-4" aria-hidden="true">DAX</span>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>SQL</span><span>MySQL</span><span>Excel</span><span>PivotTables</span><span>Power BI</span><span>DAX</span><span>Python</span><span>Data Cleaning</span><span>Dashboards</span><span>KPIs</span>
+          <span>SQL</span><span>MySQL</span><span>Excel</span><span>PivotTables</span><span>Power BI</span><span>DAX</span><span>Python</span><span>Data Cleaning</span><span>Dashboards</span><span>KPIs</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="container two-column">
+        <div class="reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious about the story <span class="grad-text">behind the numbers.</span></h2></div>
+        <div class="about-copy">
+          <p class="reveal">I'm a Computer Science and Engineering graduate building my career in data analytics. I combine data preparation, SQL queries, spreadsheets and visualisation to answer practical business questions.</p>
+          <p class="reveal">My approach is to learn by doing: work with real datasets, ask clear questions, validate the results, and communicate findings in a way people can act on.</p>
+
+          <div class="terminal reveal" id="terminal">
+            <div class="term-bar"><i></i><i></i><i></i><span>query.sql &middot; illustrative example</span></div>
+            <pre><code id="sqlOut"></code><span class="caret"></span></pre>
+            <div class="term-result" id="termResult">
+              <div class="tr-row" style="--w:92%"><span>Electronics</span><b></b></div>
+              <div class="tr-row" style="--w:64%"><span>Furniture</span><b></b></div>
+              <div class="tr-row" style="--w:41%"><span>Accessories</span><b></b></div>
+            </div>
+          </div>
+
+          <div class="about-facts reveal">
+            <div><span class="fact-number" data-count="2">0</span><span>Projects</span></div>
+            <div><span class="fact-number" data-count="4">0</span><span>Core tools</span></div>
+            <div><span class="fact-number" data-count="3">0</span><span>Steps in my process</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading"><div class="reveal"><p class="eyebrow">02 / SKILLS</p><h2>Tools I use<span class="grad-text">.</span></h2></div><p class="section-intro reveal">A practical toolkit for exploring, analysing and communicating data.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card tilt reveal"><div class="skill-icon icon-sql">SQL</div><h3>SQL / MySQL</h3><p>Filtering, joins, aggregation, sorting, and building queries to answer questions about data.</p><span class="skill-tag">Querying &amp; analysis</span></article>
+          <article class="skill-card tilt reveal"><div class="skill-icon icon-excel">▦</div><h3>Microsoft Excel</h3><p>Organising data, cleaning values, using formulas and PivotTables, and summarising information.</p><span class="skill-tag">Cleaning &amp; summaries</span></article>
+          <article class="skill-card tilt reveal"><div class="skill-icon icon-powerbi">▥</div><h3>Power BI</h3><p>Turning datasets into clear reports with visuals, KPI cards and interactive filters.</p><span class="skill-tag">Visualisation</span></article>
+          <article class="skill-card tilt reveal"><div class="skill-icon icon-python">Py</div><h3>Python</h3><p>Programming fundamentals and beginner data tasks, with more projects on the way.</p><span class="skill-tag">Building up</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECT -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading"><div class="reveal"><p class="eyebrow">03 / PROJECTS</p><h2>Data in <span class="grad-text">action.</span></h2></div><p class="section-intro reveal">Two projects, from sales performance to customer retention, turning raw data into clear insights.</p></div>
+
+        <article class="project-card reveal">
+          <div class="project-art tilt">
+            <img class="project-screenshot" src="retail-sales-dashboard.png" loading="lazy" alt="Retail Sales Analysis dashboard showing total sales of 36.14K, 100 orders, 292 units sold, category and regional sales, product sales, and monthly sales trend">
+            <span class="art-caption">ACTUAL PROJECT / POWER BI DASHBOARD</span>
+          </div>
+          <div class="project-info">
+            <div class="project-status"><span class="status-dot"></span> PROJECT 01</div>
+            <h3>Retail Sales Data Analysis</h3>
+            <p>I analysed a synthetic retail sales dataset using Excel PivotTables, MySQL queries and aggregations, and Power BI visualisations. The dashboard compares sales by product, category, region and month to highlight business performance.</p>
+
+            <div class="kpis">
+              <div class="kpi"><b><span data-count="36.14" data-decimals="2">0</span>K</b><span>Total sales</span></div>
+              <div class="kpi"><b><span data-count="100">0</span></b><span>Orders</span></div>
+              <div class="kpi"><b><span data-count="292">0</span></b><span>Units sold</span></div>
+            </div>
+
+            <div class="project-details"><div><span>FOCUS</span><b>Retail sales insights</b></div><div><span>TOOLS</span><b>Excel · MySQL · Power BI</b></div></div>
+            <div class="project-tags"><span>Laptop: top product</span><span>Electronics: top category</span><span>North: top region</span><span>April: peak month</span></div>
+            <a class="text-link" href="https://github.com/chsrivani0401-cell/retail-sales-data-analysis" target="_blank" rel="noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a>
+            <p class="project-footnote">GitHub includes project documentation and supporting files.</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" style="margin-top:28px">
+          <div class="project-art tilt">
+            <img class="project-screenshot" src="churn-dashboard.png" loading="lazy" alt="Customer Churn and Retention Analysis Excel dashboard built on the IBM Telco Customer Churn dataset" onerror="this.style.display='none';this.parentNode.classList.add('no-img')">
+            <div class="art-fallback" aria-hidden="true">
+              <div class="mini-bars big"><i style="--d:0s"></i><i style="--d:.15s"></i><i style="--d:.3s"></i><i style="--d:.45s"></i><i style="--d:.6s"></i><i style="--d:.75s"></i><i style="--d:.9s"></i><i style="--d:1.05s"></i></div>
+              <span class="fc-label">EXCEL DASHBOARD</span>
+            </div>
+            <span class="art-caption">ACTUAL PROJECT / EXCEL DASHBOARD</span>
+          </div>
+          <div class="project-info">
+            <div class="project-status"><span class="status-dot"></span> PROJECT 02 · COMPLETED</div>
+            <h3>Customer Churn &amp; Retention Analysis</h3>
+            <p>I analysed the IBM Telco Customer Churn dataset to find which customer segments are more likely to leave. Using Power Query, PivotTables and formulas, I explored how contract type, tenure, payment method and services relate to churn, and presented the results in an interactive Excel dashboard.</p>
+
+            <div class="kpis">
+              <div class="kpi"><b><span data-count="7.04" data-decimals="2">0</span>K</b><span>Customers</span></div>
+              <div class="kpi"><b><span data-count="21">0</span></b><span>Columns</span></div>
+              <div class="kpi"><b><span data-count="6">0</span></b><span>Business questions</span></div>
+            </div>
+
+            <div class="project-details"><div><span>FOCUS</span><b>Churn &amp; retention patterns</b></div><div><span>TOOLS</span><b>Excel · Power Query · PivotTables</b></div></div>
+            <div class="project-tags"><span>Contract type</span><span>Tenure</span><span>Payment method</span><span>Internet service</span><span>Additional services</span></div>
+
+            <div class="flow" aria-label="Project workflow"><span>Collect</span><span>Understand</span><span>Clean</span><span>Validate</span><span>Explore</span><span>PivotTables</span><span>Dashboard</span><span>Insights</span></div>
+
+            <details class="q-box">
+              <summary>Key business questions</summary>
+              <ul>
+                <li>What is the overall customer churn rate?</li>
+                <li>Which contract type has the highest churn?</li>
+                <li>How does customer tenure relate to churn?</li>
+                <li>Which payment method has the highest churn?</li>
+                <li>Which internet service category has the highest churn?</li>
+                <li>How do additional services relate to customer retention?</li>
+              </ul>
+            </details>
+
+            <a class="text-link" href="https://github.com/chsrivani0401-cell/customer-churn-retention-analysis" target="_blank" rel="noreferrer">View project on GitHub <span aria-hidden="true">↗</span></a>
+            <p class="project-footnote">Workbook includes Dashboard, Data Quality and Insights sheets. This analysis identifies patterns and associations in churn; it does not establish the causes of churn.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- APPROACH -->
+    <section class="section approach-section">
+      <div class="container approach-grid">
+        <div class="reveal"><p class="eyebrow">04 / MY APPROACH</p><h2>Ask. Analyse.<br><span class="grad-text">Make it clear.</span></h2></div>
+        <div class="approach-steps">
+          <div class="reveal"><span>01</span><div><h3>Understand the question</h3><p>Start with the business problem and decide what needs to be measured.</p></div></div>
+          <div class="reveal"><span>02</span><div><h3>Explore the data</h3><p>Clean, query and validate the data before drawing conclusions.</p></div></div>
+          <div class="reveal"><span>03</span><div><h3>Communicate the insight</h3><p>Use clear visuals and simple explanations to make findings useful.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-card reveal">
+        <div><p class="eyebrow">05 / LET'S CONNECT</p><h2>Let's talk <span class="grad-text">data.</span></h2><p>If you're hiring, working in data analytics, or have feedback on my project, I'd be happy to hear from you.</p></div>
+        <div class="contact-actions">
+          <a class="button button-light" href="https://www.linkedin.com/in/srivanichatla" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="button button-outline-light" href="https://github.com/chsrivani0401-cell" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-decoration" aria-hidden="true">S<span>.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">S</span><span>Srivani Chatla<span class="brand-dot">.</span></span></a><a href="#home" class="back-top">Back to top ↑</a><small>© <span id="year"></span> Srivani Chatla</small></div></footer>
+  <button class="motion-toggle" id="motionToggle" type="button" aria-pressed="true">⏸ Motion: on</button>
+  <script src="script.js"></script>
+</body>
+</html>
